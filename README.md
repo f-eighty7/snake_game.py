@@ -2,6 +2,10 @@
 
 A classic Snake game built with Python's built-in `turtle` module.
 
+## Screenshot
+
+![Snake Game](image.png)
+
 ## Gameplay
 
 Control the snake using the arrow keys and eat the blue food to grow longer and increase your score. The game ends if the snake hits a wall or runs into its own tail.
